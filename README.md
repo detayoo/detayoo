@@ -1,4 +1,4 @@
-# Tayo Adedigba
+[![Tayo Adedigba. Design engineer.](./banner.png)](https://www.adedigba.online)
 
 Design engineer. I design product interfaces and build them myself in React, Next.js and TypeScript. The part I care about most is the last 10%: motion, small interactions, and getting every state right.
 
