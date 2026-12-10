@@ -2,7 +2,7 @@
 
 Design engineer. I design product interfaces and build them myself in React, Next.js and TypeScript. The part I care about most is the last 10%: motion, small interactions, and getting every state right.
 
-Design engineer at [Makesales](https://usemakesales.com). Open to design engineer roles.
+Design engineer at [Makesales](https://usemakesales.com).
 
 [Portfolio](https://www.adedigba.online) · [LinkedIn](https://www.linkedin.com/in/tayo-adedigba) · [X](https://x.com/adedigggba)
 
