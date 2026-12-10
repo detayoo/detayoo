@@ -4,7 +4,7 @@ Design engineer. I design product interfaces and build them myself in React, Nex
 
 Design engineer at [Makesales](https://usemakesales.com).
 
-[Portfolio](https://www.adedigba.online) · [LinkedIn](https://www.linkedin.com/in/tayo-adedigba) · [X](https://x.com/adedigggba)
+[Portfolio](https://www.adedigba.online) · [LinkedIn](https://www.linkedin.com/in/tayo-adedigba)
 
 ## Things I've built
 
